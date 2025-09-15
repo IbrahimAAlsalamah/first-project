@@ -1,29 +1,27 @@
-# first-project
+# Vue Jobs
 
-This template should help get you started developing with Vue 3 in Vite.
+A job board application built with [Vue 3](https://vuejs.org/) and [Vite](https://vitejs.dev/). Users can browse, add, edit, and delete job listings. Styled with [Tailwind CSS](https://tailwindcss.com/).
 
-## Recommended IDE Setup
+## Features
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Browse all job listings
+- Add a new job
+- Edit or delete existing jobs
+- View job details and company info
+- Responsive design
 
-## Customize configuration
+## Project Structure
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
 ```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
+src/
+  assets/           # Images and styles
+  components/       # Vue components (Navbar, JobListing, etc.)
+  router/           # Vue Router setup
+  views/            # Page views (Home, Jobs, Add/Edit Job, Not Found)
+  Jobs.json         # Sample job data
+  jobs.json         # Used by json-server for API
+  main.js           # App entry point
+public/
+  favicon.ico
+_theme_files/       # HTML theme reference files
 ```
